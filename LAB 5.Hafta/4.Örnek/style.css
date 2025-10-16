@@ -1,0 +1,90 @@
+/* Genel sayfa ayarları */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Form kapsayıcısı stilizasyonu */
+#form1 {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    transition: transform 0.3s ease-in-out;
+}
+
+#form1:hover {
+    transform: translateY(-5px);
+}
+
+/* Tablo ve hücre stilleri */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 15px; /* Satırlar arasında boşluk */
+}
+
+td {
+    padding: 0;
+    vertical-align: middle;
+}
+
+/* Etiket stilleri (Full Name, Email Address) */
+td:first-child {
+    color: #4a4a4a;
+    font-weight: 600;
+    font-size: 15px;
+    padding-right: 15px;
+}
+
+/* Giriş alanları stilleri */
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+    color: #333;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+    outline: none;
+}
+
+/* Gönder butonu stilleri */
+input[type="submit"] {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.1s;
+    width: auto; /* Otomatik genişlik */
+    display: block; /* Tam genişlik olmaması için */
+    margin-left: auto; /* Sağa hizalama */
+}
+
+input[type="submit"]:hover {
+    background-color: #218838;
+    box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+}
+
+input[type="submit"]:active {
+    background-color: #1e7e34;
+    transform: scale(0.98);
+}
